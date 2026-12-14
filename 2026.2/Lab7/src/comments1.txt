@@ -1,0 +1,2 @@
+A solução da etapa 1 utiliza synchronized, uma ferramenta de Java, junto com wait e notifyAll, mecanismos que possibilitam a concorrência. Já a solução 2 utiliza 
+Lock junto com uma variável condicional, o que permite que a execução não fique travada quando uma thread está no wait. 
